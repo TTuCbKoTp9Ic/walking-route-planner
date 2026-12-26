@@ -1,0 +1,10 @@
+__pycache__/
+cache/
+build/
+dist/
+*.spec
+.DS_Store
+.claude/
+old/
+screenshots/
+launcher.ipynb

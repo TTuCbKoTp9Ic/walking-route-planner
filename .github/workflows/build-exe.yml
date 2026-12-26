@@ -1,0 +1,27 @@
+# Builds WalkingPlanner.exe on a Windows machine; download it from the run's "Artifacts"
+name: Build Windows exe
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt pyinstaller
+      - run: pyinstaller --onefile --name WalkingPlanner --add-data "static;static" --collect-all highspy --collect-all pulp run.py
+      - name: Check that the exe starts and answers
+        shell: pwsh
+        run: |
+          $p = Start-Process dist\WalkingPlanner.exe -ArgumentList '--no-browser' -PassThru
+          $ok = $false
+          foreach ($i in 1..60) {
+            try { Invoke-RestMethod http://127.0.0.1:8000/api/ping; $ok = $true; break } catch { Start-Sleep 2 }
+          }
+          Stop-Process -Name WalkingPlanner -Force
+          if (-not $ok) { exit 1 }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WalkingPlanner
+          path: dist/WalkingPlanner.exe

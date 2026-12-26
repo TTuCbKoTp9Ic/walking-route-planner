@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "hasStart": true,
+ "hasFinish": true,
+ "finishPinned": false,
+ "settings": {
+  "start": "09:00",
+  "end": "18:00"
+ },
+ "points": [
+  {
+   "name": "A",
+   "lat": 48.455,
+   "lon": 35.03,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "B",
+   "lat": 48.455,
+   "lon": 35.035000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "C",
+   "lat": 48.455,
+   "lon": 35.04,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "D",
+   "lat": 48.455,
+   "lon": 35.045,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "E",
+   "lat": 48.455,
+   "lon": 35.050000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "F",
+   "lat": 48.455,
+   "lon": 35.055,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "G",
+   "lat": 48.458999999999996,
+   "lon": 35.03,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "H",
+   "lat": 48.458999999999996,
+   "lon": 35.035000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "I",
+   "lat": 48.458999999999996,
+   "lon": 35.04,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "J",
+   "lat": 48.458999999999996,
+   "lon": 35.045,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "K",
+   "lat": 48.458999999999996,
+   "lon": 35.050000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "L",
+   "lat": 48.458999999999996,
+   "lon": 35.055,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "M",
+   "lat": 48.463,
+   "lon": 35.03,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "N",
+   "lat": 48.463,
+   "lon": 35.035000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "O",
+   "lat": 48.463,
+   "lon": 35.04,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "P",
+   "lat": 48.463,
+   "lon": 35.045,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "Q",
+   "lat": 48.463,
+   "lon": 35.050000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "R",
+   "lat": 48.463,
+   "lon": 35.055,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "S",
+   "lat": 48.467,
+   "lon": 35.03,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "T",
+   "lat": 48.467,
+   "lon": 35.035000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "U",
+   "lat": 48.467,
+   "lon": 35.04,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "V",
+   "lat": 48.467,
+   "lon": 35.045,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "W",
+   "lat": 48.467,
+   "lon": 35.050000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "X",
+   "lat": 48.467,
+   "lon": 35.055,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "Y",
+   "lat": 48.471,
+   "lon": 35.03,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  },
+  {
+   "name": "Z",
+   "lat": 48.471,
+   "lon": 35.035000000000004,
+   "duration": 0,
+   "windows": [],
+   "mandatory": false
+  }
+ ]
+}

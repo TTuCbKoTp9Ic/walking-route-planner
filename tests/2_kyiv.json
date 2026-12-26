@@ -1,0 +1,157 @@
+{
+  "version": 2,
+  "hasStart": true,
+  "hasFinish": true,
+  "finishPinned": true,
+  "settings": {
+    "start": "10:00",
+    "end": "17:30"
+  },
+  "points": [
+    {
+      "name": "Київ-Пасажирський",
+      "lat": 50.4405,
+      "lon": 30.4897,
+      "duration": 0,
+      "windows": [],
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Києво-Печерська лавра",
+      "lat": 50.43475,
+      "lon": 30.55431,
+      "duration": 180,
+      "windows": [
+        {
+          "open": "09:00",
+          "close": "18:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Софійський собор",
+      "lat": 50.45291,
+      "lon": 30.51425,
+      "duration": 60,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "18:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Андріївська церква",
+      "lat": 50.459,
+      "lon": 30.51799,
+      "duration": 40,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Володимирська гірка",
+      "lat": 50.456,
+      "lon": 30.5265,
+      "duration": 30,
+      "windows": [],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Золоті ворота",
+      "lat": 50.44885,
+      "lon": 30.51337,
+      "duration": 30,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "18:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Ботанічний сад імені Фоміна",
+      "lat": 50.443,
+      "lon": 30.508,
+      "duration": 45,
+      "windows": [
+        {
+          "open": "09:00",
+          "close": "19:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Ранковий ярмарок",
+      "lat": 50.4422,
+      "lon": 30.521,
+      "duration": 30,
+      "windows": [
+        {
+          "open": "07:00",
+          "close": "10:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Екскурсія в театрі",
+      "lat": 50.4467,
+      "lon": 30.5123,
+      "duration": 90,
+      "windows": [
+        {
+          "open": "12:00",
+          "close": "13:00"
+        }
+      ],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Собачий острів",
+      "lat": 50.5042805,
+      "lon": 30.5287607,
+      "duration": 30,
+      "windows": [],
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Майдан Незалежності",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "duration": 0,
+      "windows": [],
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "hasStart": true,
+  "hasFinish": true,
+  "finishPinned": true,
+  "settings": {
+    "start": "09:00",
+    "end": "12:30"
+  },
+  "points": [
+    {
+      "name": "Заросляк",
+      "lat": 48.1642,
+      "lon": 24.53688,
+      "windows": [],
+      "duration": 0,
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "водоспади",
+      "lat": 48.160074152289226,
+      "lon": 24.517911672592167,
+      "windows": [
+        {
+          "open": "09:00",
+          "close": "18:00"
+        }
+      ],
+      "duration": 0,
+      "mandatory": true,
+      "customWindows": false,
+      "customDuration": false
+    },
+    {
+      "name": "Говерла",
+      "lat": 48.16021,
+      "lon": 24.49994,
+      "windows": [],
+      "duration": 0,
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    }
+  ]
+}

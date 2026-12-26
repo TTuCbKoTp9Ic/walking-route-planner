@@ -1,0 +1,135 @@
+{
+  "version": 2,
+  "hasStart": true,
+  "hasFinish": true,
+  "finishPinned": true,
+  "settings": {
+    "start": "09:00",
+    "end": "20:00"
+  },
+  "points": [
+    {
+      "name": "Дніпро-Головний",
+      "lat": 48.47808,
+      "lon": 35.01499,
+      "windows": [],
+      "duration": 0,
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Планетарій",
+      "lat": 48.46008,
+      "lon": 35.08263,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "11:00"
+        },
+        {
+          "open": "17:00",
+          "close": "18:00"
+        }
+      ],
+      "duration": 60,
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Консультації в університеті",
+      "lat": 48.43486,
+      "lon": 35.03778,
+      "windows": [
+        {
+          "open": "11:30",
+          "close": "13:00"
+        }
+      ],
+      "duration": 45,
+      "mandatory": true,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Історичний музей імені Яворницького",
+      "lat": 48.45644,
+      "lon": 35.06128,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      ],
+      "duration": 90,
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Парк імені Лазара Глоби",
+      "lat": 48.46974,
+      "lon": 35.02853,
+      "windows": [],
+      "duration": 30,
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Діорама",
+      "lat": 48.45622,
+      "lon": 35.06428,
+      "windows": [
+        {
+          "open": "10:00",
+          "close": "13:00"
+        },
+        {
+          "open": "14:00",
+          "close": "17:00"
+        }
+      ],
+      "duration": 45,
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Ботанічний сад ДНУ",
+      "lat": 48.43581,
+      "lon": 35.04306,
+      "windows": [
+        {
+          "open": "09:00",
+          "close": "18:00"
+        }
+      ],
+      "duration": 60,
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "МОСТ Сіті",
+      "lat": 48.46675,
+      "lon": 35.05104,
+      "windows": [],
+      "duration": 60,
+      "mandatory": false,
+      "customWindows": true,
+      "customDuration": true
+    },
+    {
+      "name": "Дніпро-Головний",
+      "lat": 48.47815612531459,
+      "lon": 35.014972686767585,
+      "windows": [],
+      "duration": 30,
+      "mandatory": true,
+      "customWindows": false,
+      "customDuration": true
+    }
+  ]
+}
