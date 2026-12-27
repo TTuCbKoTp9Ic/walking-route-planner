@@ -60,6 +60,13 @@ def _build_model(points, tau, day_start, day_end, has_finish):
         cost = 0.0 if j == FIN else tau[i][j]
         prob += t[i] + durations[i] * y[i] + cost - t[j] <= big_m * (1 - x[i, j])
 
+    # Legs that take no time (two places on one spot, no stay) could close into a loop of their
+    # own that times alone do not forbid, so the stops joined by them are also numbered
+    instant = [(i, j) for i, j in x if j != FIN and durations[i] + tau[i][j] < 1]
+    u = {k: pulp.LpVariable(f'u_{k}', lowBound=0, upBound=n) for a in instant for k in a}
+    for i, j in instant:
+        prob += u[j] >= u[i] + 1 - (n + 1) * (1 - x[i, j])
+
     # exactly one window chosen if visited, and the visit must fit fully inside it
     for i in REAL:
         windows = points[i]['windows']

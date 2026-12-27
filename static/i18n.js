@@ -12,8 +12,8 @@ const STRINGS = {
     middleHint: '\u2630 drag to reorder: the higher a point is, the more important it is. Drag a point onto Start or Finish to swap them.',
     finishHint: 'The newest point is the finish, until you drag another one here.',
     variant: 'Variant',
-    variantPriority: 'Strictly highest priority first',
-    variantCount: 'Maximize the overall number of points visited',
+    variantPriority: 'Priority',
+    variantCount: 'Count',
     helpPriority: 'Keeps the points highest in your list, even if that means visiting fewer of them.',
     helpCount: 'Fits in the largest number of points, even if that means skipping ones near the top of your list. ' +
       'If two choices fit the same number, the one with the higher points wins.',
@@ -92,8 +92,8 @@ const STRINGS = {
     middleHint: 'Перетягуйте за \u2630, щоб змінити порядок: що вища точка, то вона важливіша. Перетягніть точку на Старт чи Фініш, щоб поміняти їх місцями.',
     finishHint: 'Фінішем є найновіша точка, доки ви не перетягнете сюди іншу.',
     variant: 'Варіант',
-    variantPriority: 'Суворо за пріоритетом',
-    variantCount: 'Якнайбільше відвіданих точок',
+    variantPriority: 'Пріоритет',
+    variantCount: 'Кількість',
     helpPriority: 'Зберігає точки з верху списку, навіть якщо тоді вдасться відвідати менше.',
     helpCount: 'Вміщує найбільшу кількість точок, навіть якщо доведеться пропустити верхні. ' +
       'За однакової кількості перемагає набір із важливішими точками.',
